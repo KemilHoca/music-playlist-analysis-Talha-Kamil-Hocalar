@@ -9,11 +9,11 @@
 # METHOD AÇIKLAMALARI
 
 
-**get_total_duration(songs):** Listeye eklenen şarkıların süresini hesaplamayı sağlar.
-**get_most_played(songs):** En fazla dinlenen şarkıyı bulmayı sağlar.
-**average_duration(songs):** Çalma listesinin ortalamasını alır.
-**print_playlist(songs):** Diğer methodların birleştiği; listeyi, istatistikleriyle birlikte yazdırdığımız method.
-**main():** Değer girdiğimiz ana method.
+- **get_total_duration(songs):** Listeye eklenen şarkıların süresini hesaplamayı sağlar.
+- **get_most_played(songs):** En fazla dinlenen şarkıyı bulmayı sağlar.
+- **average_duration(songs):** Çalma listesinin ortalamasını alır.
+- **print_playlist(songs):** Diğer methodların birleştiği; listeyi, istatistikleriyle birlikte yazdırdığımız method.
+- **main():** Değer girdiğimiz ana method.
 
 
 # ÇALIŞTIRMA BİLGİSİ
